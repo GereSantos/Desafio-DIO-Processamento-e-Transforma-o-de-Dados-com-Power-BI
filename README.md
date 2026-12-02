@@ -119,3 +119,5 @@ Durante o desenvolvimento, pratiquei principalmente:
 
 **Projeto desenvolvido para fins de estudo, como parte de um desafio da
 DIO.**
+
+<img width="1387" height="788" alt="Dashboard" src="https://github.com/user-attachments/assets/f675eba6-d3b2-4177-8a0b-db1aeb663b3e" />
