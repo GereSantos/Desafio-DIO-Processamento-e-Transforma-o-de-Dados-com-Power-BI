@@ -1,4 +1,4 @@
-# Azure Company - Análise de Dados com Power BI
+# Azure Company --- Análise de Dados com Power BI
 
 Este projeto foi desenvolvido como parte de um desafio da **DIO**, com o
 objetivo de praticar o processo de preparação, modelagem e análise de
@@ -119,5 +119,3 @@ Durante o desenvolvimento, pratiquei principalmente:
 
 **Projeto desenvolvido para fins de estudo, como parte de um desafio da
 DIO.**
-
-<img width="1387" height="788" alt="Dashboard" src="https://github.com/user-attachments/assets/f675eba6-d3b2-4177-8a0b-db1aeb663b3e" />
